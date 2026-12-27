@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ultrafpsboost",
+  "version": "${version}",
+  "name": "Ultra FPS Boost",
+  "description": "Lightweight Fabric mod that maximizes FPS by optimizing graphics settings and memory automatically.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.ultrafps.UltraFPSBoostClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
