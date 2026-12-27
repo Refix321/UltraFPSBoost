@@ -48,7 +48,7 @@ public class UltraFPSBoostClient implements ClientModInitializer {
     }
 
     private void applyUltraLowSettings(MinecraftClient client) {
-        client.options.getGraphicsMode().setValue(GraphicsMode.FAST);
+       
         client.options.getCloudRenderMode().setValue(CloudRenderMode.OFF);
         client.options.getParticles().setValue(ParticlesMode.MINIMAL);
         client.options.getAo().setValue(false);
